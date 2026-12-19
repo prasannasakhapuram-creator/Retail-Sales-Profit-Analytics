@@ -1,3 +1,7 @@
 .streamlit/secrets.toml
 __pycache__/
 *.pyc
+
+.streamlit/secrets.local.backup
+
+.streamlit/secrets.local.backup
